@@ -6,8 +6,8 @@ https://www.figma.com/design/6yfHd1I8cSgniWZXafdmWW/Untitled?node-id=0-1&p=f&t=c
 
 Made By :--
 
-Bhavya Ambani
+Bhavya_Ambani
 
-Om Khandar
+Om_Khandar
 
-Vedant Dalal
+Vedant_Dalal
